@@ -23,6 +23,7 @@ I am honored to be in the Network of European Data Scientists[(NeEDS)](https://r
 
 News
 =====
+[Dec. 2026] Three Abstracts Accepted at GSC 2027, Yokohama, Japan! I will visit Japan after four years and present our work on the temporal relation between patient-reported outcome measures and daily steps.    
 [Oct. 2026] One Abstract Accepted at ISDS 2026, New York, USA! I will be in New York to present our work on an unsupervised approach to uncover meaningful patterns and insights from the wearable device data.  
 [Sept. 2026] Received an SMISS Research Grant with Dr. Yoon for "From Endoscopic Spine Video to Surgical Understanding: Annotated Spine Endoscopy Videos and AI Models for Anatomy and Procedural Steps".  
 [Jul. 2026] Three Abstracts Accepted at CNS 2026, Washington, DC, on digital health and neurological research.  
@@ -59,7 +60,7 @@ IEEE Consumer Technology Society Technical [**Committee Member**](https://ctsoc.
 
 Most Recent Update
 ======
-Oct. 15, 2026
+Dec. 12, 2026
 
 Global Visitor
 ======
